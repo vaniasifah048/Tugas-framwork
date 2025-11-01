@@ -1,0 +1,27 @@
+/* ===== style.css ===== */
+body {
+    background: linear-gradient(to bottom, rgb(56, 122, 145), rgb(195, 196, 206));
+    font-family: Arial, sans-serif;                    /*backgroundya menjadi 2 warna*/
+}
+
+h2 {
+    color: rgb(41, 42, 46);                    /* Judul jadi abu */
+    text-align: center;
+    font-size: 32px;
+}
+
+p {
+    color: rgb(57, 57, 58);              /* Paragraf jadi abu  */
+    text-align: center;
+    font-size: 18px;
+}
+
+.profile-container img {
+    text-align: center;
+    margin-top: 20px;
+    border: 5px solid black;       /* Foto ada border hitam */
+    border-radius: 0%;            /* Foto jadi kotak */
+    width: 200px;
+    display: block;                  /*bikin img dianggap block element*/
+    margin: 0 auto;                /*auto margin=otomatis ketengah*/
+}
